@@ -1,0 +1,42 @@
+/* GENERAL */
+body {
+    font-family: Arial, sans-serif;
+    transition: background 0.3s ease;
+}
+
+.hero {
+    height: 50vh;
+    background: url("https://picsum.photos/1200/600?random=9") center/cover;
+}
+
+/* PROJECT CARDS */
+.card {
+    transition: transform .3s ease;
+}
+.card:hover {
+    transform: scale(1.04);
+}
+
+/* DARK MODE */
+@media (prefers-color-scheme: dark) {
+    body {
+        background: #111;
+        color: #eee;
+    }
+    .card {
+        background: #222 !important;
+        color: #eee;
+        border: 1px solid #444;
+    }
+    footer {
+        background: #000 !important;
+    }
+}
+
+/* REDUCE MOTION */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}

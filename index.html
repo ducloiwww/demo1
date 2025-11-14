@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Demo</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">MyPortfolio</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">Giới thiệu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Dự án</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Liên hệ</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero text-center text-light d-flex align-items-center justify-content-center">
+  <div>
+    <h1 class="fw-bold">Xin chào, tôi là Loi!</h1>
+    <p class="lead">Front-end Developer • UI Designer</p>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="container py-5">
+  <h2 class="mb-4 text-center">Giới thiệu</h2>
+
+  <p class="text-center">
+    Tôi là nhà phát triển giao diện người dùng yêu thích xây dựng trải nghiệm web nhanh,
+    đẹp và dễ truy cập. Dưới đây là một số dự án đã thực hiện.
+  </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="container py-5">
+  <h2 class="mb-4 text-center">Dự án</h2>
+
+  <!-- Filter -->
+  <div class="text-center mb-4">
+    <button class="btn btn-outline-dark filter-btn active" data-filter="all">Tất cả</button>
+    <button class="btn btn-outline-dark filter-btn" data-filter="web">Web</button>
+    <button class="btn btn-outline-dark filter-btn" data-filter="ui">UI</button>
+    <button class="btn btn-outline-dark filter-btn" data-filter="game">Game</button>
+  </div>
+
+  <div class="row g-4">
+      <div class="col-md-4 project web">
+        <div class="card">
+          <img src="https://picsum.photos/500?random=1" class="card-img-top" alt="Dự án web">
+          <div class="card-body">
+            <h5 class="card-title">Website Landing Page</h5>
+            <p class="card-text">Thiết kế và xây dựng landing page hiện đại.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 project ui">
+        <div class="card">
+          <img src="https://picsum.photos/500?random=2" class="card-img-top" alt="UI Design">
+          <div class="card-body">
+            <h5 class="card-title">UI Mobile App</h5>
+            <p class="card-text">Thiết kế giao diện ứng dụng mobile.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 project game">
+        <div class="card">
+          <img src="https://picsum.photos/500?random=3" class="card-img-top" alt="Game project">
+          <div class="card-body">
+            <h5 class="card-title">Mini Game</h5>
+            <p class="card-text">Xây dựng game đơn giản bằng JavaScript.</p>
+          </div>
+        </div>
+      </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container py-5">
+  <h2 class="mb-3 text-center">Liên hệ</h2>
+
+  <form id="contactForm" class="col-md-6 mx-auto">
+    <input type="text" class="form-control mb-3" placeholder="Tên của bạn" required>
+    <input type="email" class="form-control mb-3" placeholder="Email" required>
+    <textarea class="form-control mb-3" rows="5" placeholder="Nội dung" required></textarea>
+    <button class="btn btn-dark w-100">Gửi</button>
+  </form>
+
+  <p id="msg" class="text-center mt-3"></p>
+</section>
+
+<footer class="bg-dark text-light text-center py-3">
+  © 2025 My Portfolio
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
